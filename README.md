@@ -12,11 +12,7 @@ This is an unofficial project, not affiliated with GameSir.
 
 ## Supported device
 
-| USB ID      | Mode                                              | Supported |
-|-------------|-------------------------------------------------  |-----------|
-| `3537:1093` | Xbox (XInput)                                     | yes       |
-| `3537:1094` | HID gamepad, shows up as "GameSir-Tegenaria Lite" | no        |
-| `057e:2009` | Nintendo Switch Pro Controller                    | no        |
+Only Gamesir Tegenaria Lite (Gamesir-T3 Lite) in xbox mode (hold HOME + X)
 
 Check the current mode with `lsusb`. In the unsupported modes the driver does
 nothing and the pad behaves as it would without it.
@@ -93,12 +89,6 @@ to support paddles, or you can bind them in Steam Input if it offers them.
 
 **Share also takes a screenshot.** The pad sends Win+PrtSc by itself on its
 keyboard interface. The driver leaves that untouched.
-
-## Known limitations
-
-- Rumble is implemented but has not been confirmed on hardware yet.
-- There is no debouncing. Short contact bounces of a few milliseconds were seen
-  on R4 of the test unit and may register as double presses.
 
 ## How it works
 
