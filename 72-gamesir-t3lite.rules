@@ -1,0 +1,12 @@
+# hid-gamesir-t3lite exposes the whole pad including the paddles, so hide the
+# paddle-less duplicate that xpad creates for the same controller. Besides
+# showing up twice, it makes SDL drop the paddles: SDL reuses the button mapping
+# of the first pad it sees for every pad with the same USB ID.
+#
+# Skipped when the module is not available for the running kernel, so that the
+# pad keeps working through xpad.
+# Must sort after 70-uaccess.rules and before 73-seat-late.rules.
+ACTION!="remove", SUBSYSTEM=="input", KERNEL=="event*|js*", \
+  ENV{ID_USB_DRIVER}=="xpad", ENV{ID_VENDOR_ID}=="3537", ENV{ID_MODEL_ID}=="1093", \
+  PROGRAM=="/usr/bin/modinfo -n hid_gamesir_t3lite", \
+  MODE="0600", GROUP="root", TAG-="uaccess", ENV{ID_INPUT_JOYSTICK}=""
