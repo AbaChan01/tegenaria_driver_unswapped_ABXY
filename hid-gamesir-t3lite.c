@@ -61,10 +61,10 @@ static const struct t3_button t3_buttons[] = {
 	{  3, BIT(1), BTN_TR },
 	{  3, BIT(2), BTN_MODE },
 	/* The pad reports A/B and X/Y swapped relative to its button labels */
-	{  3, BIT(4), BTN_B },
-	{  3, BIT(5), BTN_A },
-	{  3, BIT(6), BTN_Y },
-	{  3, BIT(7), BTN_X },
+	{  3, BIT(4), BTN_A },
+	{  3, BIT(5), BTN_B },
+	{  3, BIT(6), BTN_X },
+	{  3, BIT(7), BTN_Y },
 	{ 14, BIT(1), KEY_RECORD },	/* same code xpad uses for Share */
 	{ 14, BIT(2), BTN_GRIPL },
 	{ 14, BIT(3), BTN_GRIPR },
