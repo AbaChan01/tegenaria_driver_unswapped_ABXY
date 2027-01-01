@@ -60,7 +60,7 @@ static const struct t3_button t3_buttons[] = {
 	{  3, BIT(0), BTN_TL },
 	{  3, BIT(1), BTN_TR },
 	{  3, BIT(2), BTN_MODE },
-	/* The pad reports A/B and X/Y swapped relative to its button labels */
+	/* The pad reports A/B and X/Y NOT swapped relative to its button labels */
 	{  3, BIT(4), BTN_A },
 	{  3, BIT(5), BTN_B },
 	{  3, BIT(6), BTN_X },
